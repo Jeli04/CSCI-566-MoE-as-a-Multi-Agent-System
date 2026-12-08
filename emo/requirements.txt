@@ -1,0 +1,4 @@
+# Match the version recorded in EMO's published config (custom modeling code).
+transformers==4.57.1
+accelerate==1.12.0
+torch>=2.6,<3

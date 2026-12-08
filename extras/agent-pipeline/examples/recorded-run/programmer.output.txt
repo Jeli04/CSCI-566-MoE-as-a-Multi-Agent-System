@@ -1,0 +1,21 @@
+```python
+def grid_game(s):
+    rows, cols = map(int, s.split())
+    dp = [[0] * cols for _ in range(rows)]
+
+    for i in range(rows):
+        for j in range(cols):
+            if s[i * cols + j] == '1':
+                for r in range(i, rows):
+                    for c in range(j, cols):
+                        dp[i][j] += dp[r][c]
+                        dp[r][c] += 1
+
+    return dp[0][0], dp[3][3]
+
+s = input()
+result = grid_game(s)
+print(*result)
+```
+
+This program reads the input string `s` and calculates the number of ways to place tiles in the grid using the dynamic programming approach described in the problem. It then prints the results, which are the values of `dp[0][0]` and `dp[3][3]`.

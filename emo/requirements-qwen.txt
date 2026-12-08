@@ -1,0 +1,7 @@
+# Qwen3.5 (model_type qwen3_5) is native from Transformers 5.2; the EMO pin
+# (4.57.1) cannot load it, so this file installs a separate environment.
+# Gated DeltaNet falls back to a pure-torch path when causal-conv1d and
+# flash-linear-attention are absent: slower, but no extra build dependencies.
+transformers>=5.2,<6
+accelerate>=1.12
+torch>=2.6,<3

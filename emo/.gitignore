@@ -1,0 +1,9 @@
+.venv/
+.cache/
+__pycache__/
+data/
+runs/
+slurm-*.out
+slurm_logs/*.out
+slurm_logs/*.err
+.venv-qwen/

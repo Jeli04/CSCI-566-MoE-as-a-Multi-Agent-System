@@ -1,0 +1,32 @@
+{
+  "problem_id": "1103/A",
+  "checker": "grid-game-v1",
+  "cases": [
+    {
+      "id": "public_example-1",
+      "source": "public_example",
+      "input": "010\n",
+      "supplied_output": "1 1\n1 2\n1 4\n"
+    },
+    {
+      "id": "supplied_tester_fixture-1",
+      "source": "supplied_tester_fixture",
+      "input": "010\n",
+      "supplied_output": "1 4\n4 1\n3 4\n"
+    },
+    {
+      "id": "supplied_tester_fixture-2",
+      "source": "supplied_tester_fixture",
+      "input": "0\n",
+      "supplied_output": "1 4\n"
+    },
+    {
+      "id": "supplied_tester_fixture-3",
+      "source": "supplied_tester_fixture",
+      "input": "1\n",
+      "supplied_output": "4 1\n"
+    }
+  ],
+  "full_official_test_suite_available": false,
+  "note": "Supplied tester pieces are reference fixtures of unverified provenance. Judge placements semantically; do not assume supplied output is unique or authoritative."
+}

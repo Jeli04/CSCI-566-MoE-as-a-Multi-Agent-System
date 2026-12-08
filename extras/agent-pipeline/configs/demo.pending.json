@@ -1,0 +1,26 @@
+{
+  "confirmed_by_training_team": false,
+  "checkpoint": null,
+  "checkpoint_revision": null,
+  "tokenizer": null,
+  "tokenizer_revision": null,
+  "worker_command": ["python3", "-m", "emo_pipeline.demo.hf_worker"],
+  "worker_timeout_seconds": 600,
+  "max_context_tokens": null,
+  "loading": {
+    "device": null,
+    "dtype": null,
+    "transformers_version": null
+  },
+  "formatting": {
+    "planner": {"mode": null, "prefix": null, "suffix": null, "add_special_tokens": null},
+    "programmer": {"mode": null, "prefix": null, "suffix": null, "add_special_tokens": null},
+    "tester": {"mode": null, "prefix": null, "suffix": null, "add_special_tokens": null}
+  },
+  "generation": {
+    "planner": {"max_new_tokens": 1024, "do_sample": false, "seed": 17},
+    "programmer": {"max_new_tokens": 2048, "do_sample": false, "seed": 17},
+    "tester": {"max_new_tokens": 2048, "do_sample": false, "seed": 17}
+  },
+  "evaluation": {"image": "python:3.11-slim", "timeout": 3, "memory_mb": 256}
+}

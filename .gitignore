@@ -1,0 +1,29 @@
+# Python
+__pycache__
+*.py[cod]
+*.egg-info
+.pytest_cache
+
+# Environments and caches (no trailing slash so symlinks are ignored too)
+.venv
+.venv-qwen
+.cache
+hf_cache
+.env
+.env.*
+!.env.example*
+env.sh
+
+# Run outputs, checkpoints, logs
+runs
+slurm_logs
+slurm-*.out
+*.safetensors
+*.gguf
+*.pt
+*.bin
+
+# Data that setup scripts download (debugbench's task file is tracked)
+emo/data
+
+.DS_Store

@@ -1,0 +1,55 @@
+{
+  "model_source": "public_baseline",
+  "selection_basis": "Public quantized OLMoE baseline for the single-pass coding workflow",
+  "checkpoint": "allenai/OLMoE-1B-7B-0924-Instruct-GGUF",
+  "checkpoint_revision": "02ab6ea6894a8418eb14f6d8ee1bfb08bd298080",
+  "tokenizer": "allenai/OLMoE-1B-7B-0924-Instruct",
+  "tokenizer_revision": "7f1c97f440f06ce36705e4f2b843edb5925f4498",
+  "quantization": "Q4_K_M",
+  "worker_command": [
+    "python3",
+    "-m",
+    "emo_pipeline.demo.llama_worker"
+  ],
+  "worker_timeout_seconds": 720,
+  "generation_timeout_seconds": 600,
+  "max_context_tokens": 2048,
+  "loading": {
+    "binary": "SET_LLAMA_SERVER_PATH",
+    "runtime_commit": "7d7f02875",
+    "runtime_archive_sha256": "4da4edb437358d31d55938ad849d262ca31b0e0ffb35e9caedb727a0cd5a8f0f",
+    "model_file": "SET_MODEL_FILE_PATH",
+    "model_sha256": "8c310f1435a1222338fd2d3d974975be9cd908180b644bab0c2a94da1ac32f3f",
+    "gpu_layers": 99,
+    "backend": "Metal",
+    "startup_timeout_seconds": 240
+  },
+  "formatting": {
+    "template_file": "SET_CHAT_TEMPLATE_PATH",
+    "template_sha256": "1ca918f1bbf9c4d4de517e7fc5d1fa80ce0be74fb8df8a66b74d931a6b8bdf0a",
+    "bos_token_id": 50279,
+    "eos_token_id": 50279
+  },
+  "generation": {
+    "planner": {
+      "max_new_tokens": 512,
+      "do_sample": false,
+      "seed": 17
+    },
+    "programmer": {
+      "max_new_tokens": 768,
+      "do_sample": false,
+      "seed": 17
+    },
+    "tester": {
+      "max_new_tokens": 512,
+      "do_sample": false,
+      "seed": 17
+    }
+  },
+  "evaluation": {
+    "image": "python:3.11-slim",
+    "timeout": 3,
+    "memory_mb": 256
+  }
+}

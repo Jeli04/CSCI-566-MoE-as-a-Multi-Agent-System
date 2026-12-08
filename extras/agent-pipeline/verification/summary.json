@@ -1,0 +1,10 @@
+{
+  "checked_on": "2026-11-28",
+  "tests_passed": 25,
+  "tests_skipped": 4,
+  "failures": 0,
+  "container_checks": "Skipped: Docker daemon is not running",
+  "model_rerun": false,
+  "private_shared_archive_included": false,
+  "test_data": "Hand-written temporary software fixture, not research evidence"
+}

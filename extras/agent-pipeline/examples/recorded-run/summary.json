@@ -1,0 +1,51 @@
+{
+  "source_run": "olmoe-q4-demo-001",
+  "started_utc": "2026-11-08T20:51:07.449503+00:00",
+  "status": "completed",
+  "checkpoint": "allenai/OLMoE-1B-7B-0924-Instruct-GGUF",
+  "checkpoint_revision": "02ab6ea6894a8418eb14f6d8ee1bfb08bd298080",
+  "model_sha256": "8c310f1435a1222338fd2d3d974975be9cd908180b644bab0c2a94da1ac32f3f",
+  "tokenizer_revision": "7f1c97f440f06ce36705e4f2b843edb5925f4498",
+  "template_sha256": "1ca918f1bbf9c4d4de517e7fc5d1fa80ce0be74fb8df8a66b74d931a6b8bdf0a",
+  "runtime_commit": "7d7f02875",
+  "context_tokens": 2048,
+  "generation": {
+    "planner": {
+      "max_new_tokens": 512,
+      "do_sample": false,
+      "seed": 17
+    },
+    "programmer": {
+      "max_new_tokens": 768,
+      "do_sample": false,
+      "seed": 17
+    },
+    "tester": {
+      "max_new_tokens": 512,
+      "do_sample": false,
+      "seed": 17
+    }
+  },
+  "elapsed_seconds": 75.33006041697809,
+  "roles": {
+    "planner": {
+      "input_tokens": 315,
+      "output_tokens": 512,
+      "seconds": 24.42611716699321,
+      "finish_reason": "length"
+    },
+    "programmer": {
+      "input_tokens": 855,
+      "output_tokens": 223,
+      "seconds": 8.53755124998861,
+      "finish_reason": "eos"
+    },
+    "tester": {
+      "input_tokens": 629,
+      "output_tokens": 368,
+      "seconds": 8.726480041019386,
+      "finish_reason": "eos"
+    }
+  },
+  "note": "Curated summary from original record.json. Text outputs, code, and evaluation files are byte-for-byte copies; no new model run."
+}

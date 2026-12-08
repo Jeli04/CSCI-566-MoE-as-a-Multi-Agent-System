@@ -1,0 +1,10 @@
+{"issues": ["Potential issue: The code does not handle empty input strings"], "cases": [
+  {"input": "010", "expected_output": "1 1", "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '010'."},
+  {"input": "100", "expected_output": "1 1", "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '100'."},
+  {"input": "001", "expected_output": "1 2", "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '001'."},
+  {"input": "111", "expected_output": "1 1", "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '111'."},
+  {"input": "000", "expected_output": "1 1", "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '000'."},
+  {"input": "", "expected_output": "Potential issue: The code does not handle empty input strings", "reason": "The code does not handle empty input strings, which can lead to incorrect results or errors."},
+  {"input": "1010", "expected_output": "2 2", "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '1010'."},
+  {"input": "0101", "expected_output": "1 2", "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '0101'."}
+]}

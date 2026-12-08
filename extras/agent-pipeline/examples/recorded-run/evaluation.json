@@ -1,0 +1,218 @@
+{
+  "supplied_cases": [
+    {
+      "id": "public_example-1",
+      "source": "public_example",
+      "input": "010\n",
+      "supplied_output": "1 1\n1 2\n1 4\n",
+      "supplied_output_check": {
+        "status": "passed",
+        "detail": "Every placement is valid"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 2.704277084005298
+      }
+    },
+    {
+      "id": "supplied_tester_fixture-1",
+      "source": "supplied_tester_fixture",
+      "input": "010\n",
+      "supplied_output": "1 4\n4 1\n3 4\n",
+      "supplied_output_check": {
+        "status": "passed",
+        "detail": "Every placement is valid"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 0.4223722919996362
+      }
+    },
+    {
+      "id": "supplied_tester_fixture-2",
+      "source": "supplied_tester_fixture",
+      "input": "0\n",
+      "supplied_output": "1 4\n",
+      "supplied_output_check": {
+        "status": "passed",
+        "detail": "Every placement is valid"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 0.4120411670010071
+      }
+    },
+    {
+      "id": "supplied_tester_fixture-3",
+      "source": "supplied_tester_fixture",
+      "input": "1\n",
+      "supplied_output": "4 1\n",
+      "supplied_output_check": {
+        "status": "passed",
+        "detail": "Every placement is valid"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 0.3901667919999454
+      }
+    }
+  ],
+  "tester_parse": "parsed",
+  "tester_parse_detail": null,
+  "generated_cases": [
+    {
+      "id": "generated-1",
+      "input": "010",
+      "expected_output": "1 1",
+      "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '010'.",
+      "expected_output_is_ground_truth": false,
+      "prediction_check": {
+        "status": "failed",
+        "detail": "Expected 3 placement lines, got 1"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 0.3959471659909468
+      }
+    },
+    {
+      "id": "generated-2",
+      "input": "100",
+      "expected_output": "1 1",
+      "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '100'.",
+      "expected_output_is_ground_truth": false,
+      "prediction_check": {
+        "status": "failed",
+        "detail": "Expected 3 placement lines, got 1"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 0.3804787079861853
+      }
+    },
+    {
+      "id": "generated-3",
+      "input": "001",
+      "expected_output": "1 2",
+      "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '001'.",
+      "expected_output_is_ground_truth": false,
+      "prediction_check": {
+        "status": "failed",
+        "detail": "Expected 3 placement lines, got 1"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 0.32665154099231586
+      }
+    },
+    {
+      "id": "generated-4",
+      "input": "111",
+      "expected_output": "1 1",
+      "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '111'.",
+      "expected_output_is_ground_truth": false,
+      "prediction_check": {
+        "status": "failed",
+        "detail": "Expected 3 placement lines, got 1"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 0.3306355839886237
+      }
+    },
+    {
+      "id": "generated-5",
+      "input": "000",
+      "expected_output": "1 1",
+      "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '000'.",
+      "expected_output_is_ground_truth": false,
+      "prediction_check": {
+        "status": "failed",
+        "detail": "Expected 3 placement lines, got 1"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 0.3267474170133937
+      }
+    },
+    {
+      "id": "generated-6",
+      "input": "",
+      "expected_output": "Potential issue: The code does not handle empty input strings",
+      "reason": "The code does not handle empty input strings, which can lead to incorrect results or errors.",
+      "expected_output_is_ground_truth": false,
+      "prediction_check": {
+        "status": "invalid_test_input",
+        "detail": "Expected 1..1000 binary digits"
+      },
+      "candidate": {
+        "status": "invalid_test_input"
+      }
+    },
+    {
+      "id": "generated-7",
+      "input": "1010",
+      "expected_output": "2 2",
+      "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '1010'.",
+      "expected_output_is_ground_truth": false,
+      "prediction_check": {
+        "status": "failed",
+        "detail": "Expected 4 placement lines, got 1"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 0.4135628330113832
+      }
+    },
+    {
+      "id": "generated-8",
+      "input": "0101",
+      "expected_output": "1 2",
+      "reason": "The code correctly calculates the number of ways to place tiles in the grid for the input '0101'.",
+      "expected_output_is_ground_truth": false,
+      "prediction_check": {
+        "status": "failed",
+        "detail": "Expected 4 placement lines, got 1"
+      },
+      "candidate": {
+        "status": "runtime_error",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/work/candidate.py\", line 16, in <module>\n    result = grid_game(s)\n             ^^^^^^^^^^^^\n  File \"/work/candidate.py\", line 2, in grid_game\n    rows, cols = map(int, s.split())\n    ^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 1)\n",
+        "seconds": 0.3343686670123134
+      }
+    }
+  ],
+  "full_official_test_suite_available": false,
+  "scope": "Only archive fixtures and generated inputs; not a full benchmark score"
+}

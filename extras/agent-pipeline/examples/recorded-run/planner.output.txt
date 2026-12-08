@@ -1,0 +1,31 @@
+To solve this problem, we can use a dynamic programming approach. We will create a 2D array `dp` of size 4x4, where `dp[i][j]` represents the number of ways to place tiles from the sequence in the first `i` rows and first `j` columns of the grid.
+
+Algorithm:
+
+1. Initialize `dp` with zeros.
+2. Iterate over each row from 0 to 3 and each column from 0 to 3.
+3. For each cell (i, j), calculate the number of ways to place a tile in the current cell by considering the tiles in the sequence and the previously placed tiles in the grid.
+4. Update `dp[i][j]` with the number of ways calculated in step 3.
+5. Return `dp[0][0]` and `dp[3][3]` as the results.
+
+Correctness reasoning:
+
+The correctness of the algorithm can be justified by the following observations:
+
+1. If there is no tile in the current cell, then the number of ways to place a tile in that cell is equal to the number of ways to place a tile in the entire grid.
+2. If there is a tile in the current cell, then the number of ways to place a tile in that cell is equal to the sum of the number of ways to place a tile in the previous cell and the number of ways to place a tile in the current cell.
+3. The number of ways to place a tile in the current cell does not depend on the tiles in the sequence or the previously placed tiles in the grid.
+
+Edge cases:
+
+1. If the input string `s` is empty, the algorithm should return `(0, 0)` as there are no tiles to place.
+2. If the input string `s` contains only zeros, the algorithm should return `(0, 0)` as there are no tiles to place.
+3. If the input string `s` contains only ones, the algorithm should return `(4, 4)` as there are four possible positions for each tile.
+
+Time complexity:
+
+The time complexity of the algorithm is O(4^4) as we iterate over each cell in the grid.
+
+Space complexity:
+
+The space complexity of the algorithm is O(4^4) as we store the number of ways to place tiles in each cell in the

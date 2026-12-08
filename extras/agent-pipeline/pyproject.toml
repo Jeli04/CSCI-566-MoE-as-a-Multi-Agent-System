@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emo-role-pipeline"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Planner-Programmer-Tester coding demonstration with an OLMoE public baseline"
+
+[project.optional-dependencies]
+hf = ["torch>=2.2", "transformers==4.50.3", "accelerate>=0.26"]
+
+[project.scripts]
+emo-pipeline = "emo_pipeline.cli:main"
+
+[tool.setuptools.package-data]
+emo_pipeline = ["prompts/*.txt"]
+"emo_pipeline.demo" = ["prompts/*.txt"]
+
+[tool.setuptools.packages.find]
+include = ["emo_pipeline*"]

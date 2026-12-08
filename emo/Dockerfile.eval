@@ -1,0 +1,5 @@
+FROM python:3.11-slim
+WORKDIR /app
+COPY emo_bench.py /app/emo_bench.py
+ENV PYTHONDONTWRITEBYTECODE=1
+ENTRYPOINT ["python", "/app/emo_bench.py", "evaluate"]
